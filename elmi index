@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Κέντρο Εκπαίδευσης - Επαγγελματική Εκπαίδευση & Ανάπτυξη</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <div class="nav__brand">
+        <img src="image.jpg" alt="Λογότυπο" class="nav__logo">
+        <div>
+          <h1 class="nav__title">Κέντρο Εκπαίδευσης</h1>
+          <p class="nav__subtitle">Επαγγελματική Εκπαίδευση & Ανάπτυξη</p>
+        </div>
+      </div>
+      <div class="nav__menu">
+        <a href="#home" class="nav__link">Αρχική</a>
+        <a href="#seminars" class="nav__link">Σεμινάρια</a>
+        <a href="#contact" class="nav__link">Επικοινωνία</a>
+        <button class="btn btn--outline" id="adminLoginBtn">Διαχείριση</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero__content">
+          <h1 class="hero__title">Κέντρο Εκπαίδευσης</h1>
+          <p class="hero__subtitle">Επαγγελματική Εκπαίδευση & Ανάπτυξη</p>
+          <p class="hero__description">
+            Το Κέντρο Εκπαίδευσης προσφέρει εξειδικευμένα προγράμματα επαγγελματικής εκπαίδευσης σε διάφορους τομείς. Με εμπειρία πολλών ετών στον χώρο της εκπαίδευσης, παρέχουμε υψηλής ποιότητας σεμινάρια που ανταποκρίνονται στις σύγχρονες ανάγκες της αγοράς εργασίας.
+          </p>
+          <div class="hero__actions">
+            <a href="#seminars" class="btn btn--primary btn--lg">Βρείτε Σεμινάρια</a>
+            <a href="#contact" class="btn btn--outline btn--lg">Επικοινωνία</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories">
+      <div class="container">
+        <h2 class="section-title" id="categoriesTitle">Κατηγορίες Σεμιναρίων</h2>
+        <div class="categories__grid" id="categoriesGrid"></div>
+      </div>
+    </section>
+
+    <section class="featured-seminars">
+      <div class="container">
+        <h2 class="section-title" id="featuredTitle">Προτεινόμενα Σεμινάρια</h2>
+        <div class="seminars__grid" id="featuredSeminars"></div>
+      </div>
+    </section>
+
+    <section id="seminars" class="seminars-section" style="display: none;">
+      <div class="container">
+        <div class="seminars-header">
+          <h2 class="section-title" id="seminarsTitle">Όλα τα Σεμινάρια</h2>
+          <div class="seminars-controls">
+            <div class="search-box">
+              <input type="text" id="searchInput" placeholder="Αναζήτηση σεμιναρίων...">
+            </div>
+            <select id="categoryFilter" class="filter-select">
+              <option value="">Όλες οι κατηγορίες</option>
+            </select>
+          </div>
+        </div>
+        <div class="seminars__grid" id="seminarsGrid"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section" style="display: none;">
+      <div class="container">
+        <div class="contact__content">
+          <div class="contact__info">
+            <h2 class="section-title" id="contactTitle">Επικοινωνία</h2>
+            <div class="company-description">
+              <p>
+                Το Κέντρο Εκπαίδευσης προσφέρει εξειδικευμένα προγράμματα επαγγελματικής εκπαίδευσης σε διάφορους τομείς. Με εμπειρία πολλών ετών στον χώρο της εκπαίδευσης, παρέχουμε υψηλής ποιότητας σεμινάρια που ανταποκρίνονται στις σύγχρονες ανάγκες της αγοράς εργασίας.
+              </p>
+            </div>
+            <div class="contact__details">
+              <div class="contact__item">
+                <strong>Διεύθυνση:</strong>
+                <span>Λεωφόρος Παπάγου 45, Αθήνα 10441</span>
+              </div>
+              <div class="contact__item">
+                <strong>Τηλέφωνο:</strong>
+                <a href="tel:2101234567">210 123 4567</a>
+              </div>
+              <div class="contact__item">
+                <strong>Email:</strong>
+                <a href="mailto:info@training-center.gr">info@training-center.gr</a>
+              </div>
+            </div>
+          </div>
+          <div class="contact__form">
+            <h3 id="contactFormTitle">Στείλτε μας μήνυμα</h3>
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="contactName">Όνομα:</label>
+                <input type="text" id="contactName" name="name" required>
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Email:</label>
+                <input type="email" id="contactEmail" name="email" required>
+              </div>
+              <div class="form-group">
+                <label for="contactPhone">Τηλέφωνο:</label>
+                <input type="tel" id="contactPhone" name="phone">
+              </div>
+              <div class="form-group">
+                <label for="contactMessage">Μήνυμα:</label>
+                <textarea id="contactMessage" name="message" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary">Αποστολή</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ADMIN SECTION -->
+  <div id="adminPanel" class="admin-panel" style="display: none;">
+    <div class="admin-panel__content">
+      <div class="admin-header">
+        <h2>Διαχείριση Σεμιναρίων</h2>
+        <button class="btn btn--outline btn--sm" id="closeAdminBtn">Κλείσιμο</button>
+      </div>
+      <div class="admin-controls">
+        <button class="btn btn--primary" id="uploadExcelBtn">Ανέβασμα Excel</button>
+        <input type="file" id="excelFileInput" accept=".xlsx" style="display:none" />
+        <button class="btn btn--secondary" id="exportDataBtn">Εξαγωγή Δεδομένων</button>
+      </div>
+      <div class="admin-seminars" id="adminSeminars"></div>
+    </div>
+  </div>
+
+  <div id="seminarModal" class="modal" style="display: none;">
+    <div class="modal__content">
+      <div class="modal__header">
+        <h3 id="modalTitle">Λεπτομέρειες Σεμιναρίου</h3>
+        <button class="modal__close" id="closeSeminarModal">&times;</button>
+      </div>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div id="adminLoginModal" class="modal" style="display: none;">
+    <div class="modal__content modal__content--sm">
+      <div class="modal__header">
+        <h3>Είσοδος Διαχειριστή</h3>
+        <button class="modal__close" id="closeAdminLoginModal">&times;</button>
+      </div>
+      <div class="modal__body">
+        <form id="adminLoginForm">
+          <div class="form-group">
+            <label for="adminUsername">Όνομα χρήστη:</label>
+            <input type="text" id="adminUsername" name="username" required>
+          </div>
+          <div class="form-group">
+            <label for="adminPassword">Κωδικός:</label>
+            <input type="password" id="adminPassword" name="password" required>
+          </div>
+          <div class="modal__actions">
+            <button type="button" class="btn btn--outline" id="cancelAdminLogin">Ακύρωση</button>
+            <button type="submit" class="btn btn--primary">Είσοδος</button>
+          </div>
+        </form>
+        <div class="admin-hint">
+          <small><em>Προεπιλεγμένα διαπιστευτήρια: admin / admin</em></small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toastContainer" class="toast-container"></div>
+  <div id="loadingSpinner" class="loading-spinner" style="display: none;">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- SheetJS for Excel parsing -->
+  <script src="https://cdn.sheetjs.com/xlsx-latest/package/dist/xlsx.full.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
